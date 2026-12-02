@@ -1,5 +1,5 @@
 // Replace the empty string with your public Formspree endpoint.
-const endpoint = "";
+const endpoint = "https://formspree.io/f/mvkaedrl";
 
 const form = document.querySelector("#waitlist");
 const button = form.querySelector("button");

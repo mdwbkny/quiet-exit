@@ -8,6 +8,7 @@
   <meta name="theme-color" content="#14362c">
   <link rel="stylesheet" href="./styles.css">
   <script src="./waitlist.js" defer></script>
+  <script src="./countdown.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -25,6 +26,16 @@
           <h1>Close out old<br class="wide-break"> startup investments.</h1>
           <p class="intro">Quiet Exit helps you complete eligible share transfers and puts the closing paperwork in one place for your CPA.</p>
           <a class="button primary" href="#early-access">Get early access</a>
+          <aside class="countdown" aria-labelledby="countdown-title">
+            <h2 id="countdown-title">Time until year-end</h2>
+            <div class="countdown-clock" id="year-end-clock" hidden aria-live="off">
+              <span><strong data-unit="days"></strong>Days</span>
+              <span><strong data-unit="hours"></strong>Hours</span>
+              <span><strong data-unit="minutes"></strong>Minutes</span>
+              <span><strong data-unit="seconds"></strong>Seconds</span>
+            </div>
+            <p id="year-end-note">December 31, 2026 (Eastern time). Start early to allow time for paperwork and any required approvals.</p>
+          </aside>
         </div>
         <figure class="illustration">
           <div class="packet">

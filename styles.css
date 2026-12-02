@@ -74,3 +74,28 @@ input, select { width: 100%; min-height: 2.8rem; padding: .55rem .65rem; border:
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+.countdown {
+  margin-top: 1.65rem;
+  padding: .95rem 1.1rem;
+  max-width: 29rem;
+  border: 1px solid var(--line);
+  border-radius: .45rem;
+  background: var(--paper);
+}
+.countdown h2 { font: 700 1rem/1.4 system-ui, sans-serif; letter-spacing: normal; }
+.countdown-clock {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: .3rem;
+  margin: .6rem 0;
+}
+.countdown-clock[hidden] { display: none; }
+.countdown-clock span { font-size: .875rem; color: var(--muted); }
+.countdown-clock strong {
+  display: block;
+  font: 500 clamp(1.6rem, 4vw, 2.4rem)/1.1 var(--serif);
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+}
+.countdown p { margin-top: .4rem; color: var(--muted); font-size: .9rem; }
